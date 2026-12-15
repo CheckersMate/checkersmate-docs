@@ -17,19 +17,37 @@ GitHub Issues in this repo.
 
 ## What is in here
 
-- Introduction: what CheckersMate is, the problem it solves, how a
-  match works step by step.
-- Protocol mechanics: match lifecycle and state machine, ELO model
-  with worked numbers, rating brackets and stake caps (stakes
-  1–10 USDC), time controls, the eight variants and their first-move
-  rules.
-- Smart contract reference: every public function, parameters, return
-  types, who can call it, and the events the indexer subscribes to.
-- End-user guides: playing a rated P2P match, playing free bot games,
-  reading your rating and history.
-- Developer guide: local setup, environment variables, SDK reference,
-  API reference.
-- Contributing guide.
+An Astro Starlight site (`src/content/docs/`):
+
+- Introduction: what CheckersMate is and how a match works step by
+  step.
+- Protocol: match lifecycle and state machine, ELO model with worked
+  numbers, rating brackets and stake caps (stakes 1–10 USDC), and
+  the eight variants with their first-move rules.
+- Guides: playing a rated P2P match, and free bot games.
+- Contract reference: every public function, parameters, return
+  types, who can call it, errors, and the events the indexer
+  subscribes to.
+- Developers: local setup with verified toolchain versions,
+  architecture, and the backend API / frontend SDK reference.
+
+The contract, frontend, and backend are built and tested but not yet
+deployed; the testnet deployment is pending, so the docs publish no
+contract ID or live URL yet.
+
+## Run locally
+
+```sh
+pnpm install
+pnpm dev        # local preview with hot reload
+pnpm build      # static output in dist/, internal links validated
+pnpm preview    # serve the built site
+```
+
+Node v24.22.1 and pnpm 10.28.0. Astro 7.5.1, Starlight 0.43.3,
+TypeScript 7.0.2. The build fails on a broken internal link
+(`starlight-links-validator`), and CI runs the same build on every
+push and pull request.
 
 ## The repos
 
