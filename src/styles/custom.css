@@ -1,0 +1,50 @@
+/*
+ * CheckersMate brand theme.
+ * Navy #0d1426, cream #f5eedc, dark square #1b243a,
+ * red #c84036, gold #e8b84b — from the logo and banner.
+ */
+
+/* Dark mode (Starlight default). */
+:root {
+	--sl-color-accent-low: #1b243a;
+	--sl-color-accent: #c84036;
+	--sl-color-accent-high: #e8b84b;
+	--sl-color-white: #f5eedc;
+	--sl-color-gray-1: #e9e2cf;
+	--sl-color-gray-2: #c9c2ab;
+	--sl-color-gray-3: #9a937c;
+	--sl-color-gray-4: #5d5a4c;
+	--sl-color-gray-5: #2a3350;
+	--sl-color-gray-6: #1b243a;
+	--sl-color-black: #0d1426;
+	--sl-color-bg: #0d1426;
+	--sl-color-bg-nav: #0d1426;
+	--sl-color-bg-sidebar: #101830;
+	--sl-color-hairline-light: #2a3350;
+	--sl-color-hairline: #1b243a;
+	--sl-color-hairline-shade: #0d1426;
+	--sl-color-text-accent: #e8b84b;
+}
+
+/* Light mode: cream ground, navy text, red accent. */
+:root[data-theme='light'] {
+	--sl-color-accent-low: #f3e3d3;
+	--sl-color-accent: #c84036;
+	--sl-color-accent-high: #7e241d;
+	--sl-color-white: #0d1426;
+	--sl-color-gray-1: #1b243a;
+	--sl-color-gray-2: #2a3350;
+	--sl-color-gray-3: #4c5670;
+	--sl-color-gray-4: #7c8499;
+	--sl-color-gray-5: #c9c2ab;
+	--sl-color-gray-6: #ece4cd;
+	--sl-color-gray-7: #f5eedc;
+	--sl-color-black: #f5eedc;
+	--sl-color-bg: #f5eedc;
+	--sl-color-bg-nav: #f5eedc;
+	--sl-color-bg-sidebar: #f1e8d2;
+	--sl-color-hairline-light: #d8cfb2;
+	--sl-color-hairline: #e3dac0;
+	--sl-color-hairline-shade: #ece4cd;
+	--sl-color-text-accent: #a83229;
+}
