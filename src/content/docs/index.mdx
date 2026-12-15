@@ -1,0 +1,49 @@
+---
+title: CheckersMate
+description: Wagered, turn-based checkers on Stellar — P2P escrow, ELO ratings, eight variants, and free bot games.
+template: splash
+hero:
+  tagline: Wagered checkers on Stellar. Stake 1–10 USDC against a player at your level, with the pot held in escrow by the contract and ratings settled on-chain.
+  image:
+    file: ../../assets/logo.png
+    alt: CheckersMate logo — a black king and a red king on a navy and cream board
+  actions:
+    - text: Read the introduction
+      link: /introduction/
+      icon: right-arrow
+    - text: Play a rated match
+      link: /guides/play-a-rated-match/
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+<CardGrid>
+	<Card title="P2P escrow, no house" icon="seti:lock">
+		Both stakes are pulled into the `CheckersGame` contract when a match is
+		created and accepted. The winner takes the pot; a draw splits it. No
+		operator holds the funds in between.
+	</Card>
+	<Card title="ELO ratings and stake caps" icon="star">
+		Every player starts at 1000. You can only accept a match within 400
+		rating points, and your bracket caps your stake — new players stake at
+		most 2.5 USDC.
+	</Card>
+	<Card title="Eight variants" icon="puzzle">
+		English, International, Brazilian, Russian, Pool, Italian, Spanish, and
+		Turkish — chosen by the challenger, enforced by the contract on every
+		move.
+	</Card>
+	<Card title="Free bot games" icon="rocket">
+		Practice against ELO-banded bots with no wallet, no stake, and no rating
+		at risk. Bot games never touch the contract.
+	</Card>
+</CardGrid>
+
+:::note[Deployment status]
+The contract, frontend, and backend are built and tested but not yet
+deployed. The testnet deployment is pending, so there is no contract ID
+or live app URL to publish yet. Configuration comes from environment
+variables once deployment lands — see [Local setup](/developers/local-setup/)
+to run everything yourself today.
+:::
