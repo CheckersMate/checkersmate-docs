@@ -88,12 +88,13 @@ on is never just a cached copy.
 
 ## Hosting plan
 
-Nothing is deployed yet; the testnet deployment is pending. The
-planned topology is a $0/month free stack: frontend on Cloudflare
+The contract is deployed on Stellar testnet
+([`CBQRX6MMPKQSMIPJA27UO7D2CFYBXKMTD2J7XF6O2SUKSJAJ6RBL2RPR`](https://stellar.expert/explorer/testnet/contract/CBQRX6MMPKQSMIPJA27UO7D2CFYBXKMTD2J7XF6O2SUKSJAJ6RBL2RPR)); the frontend and backend are not hosted yet.
+The planned topology is a $0/month free stack: frontend on Cloudflare
 Workers, backend and PostgreSQL 17 in Docker on an Oracle Cloud
 Always Free Arm VM with TLS via Cloudflare Tunnel and nightly
 database backups, with a card-free fallback (Render, Supabase,
 Workers cron indexer) documented if Oracle is unavailable. Until
-deployment lands, configuration comes from environment variables
-and empty values produce honest "not deployed yet" states — see
+hosting lands, configuration comes from environment variables
+and empty values produce honest "not configured" states — see
 [Local setup](/developers/local-setup/).

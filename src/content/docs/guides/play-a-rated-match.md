@@ -4,10 +4,11 @@ description: Connect Freighter, create or accept a challenge, play with the cloc
 ---
 
 :::note[Deployment status]
-The contract and app are built and tested but not yet deployed; the
-testnet deployment is pending. This guide describes the flow as built.
-Until deployment there is no live app URL and no contract ID — see
-[Local setup](/developers/local-setup/) to run the app yourself.
+The contract is deployed on Stellar testnet
+([`CBQRX6MMPKQSMIPJA27UO7D2CFYBXKMTD2J7XF6O2SUKSJAJ6RBL2RPR`](https://stellar.expert/explorer/testnet/contract/CBQRX6MMPKQSMIPJA27UO7D2CFYBXKMTD2J7XF6O2SUKSJAJ6RBL2RPR)); the app is built and tested but not hosted
+yet, so there is no live app URL. This guide describes the flow as
+built — see [Local setup](/developers/local-setup/) to run the app
+yourself against the testnet contract.
 :::
 
 ## Connect your wallet

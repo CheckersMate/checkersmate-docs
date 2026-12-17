@@ -3,10 +3,11 @@ title: Local setup
 description: Verified toolchain versions and how to run the contract, frontend, backend, and docs locally.
 ---
 
-Everything in CheckersMate runs locally today. Nothing is deployed
-yet — the testnet deployment is pending — so configuration values
-like the contract ID are empty until then, and every component says
-so honestly instead of guessing.
+The contract is deployed on Stellar testnet
+([`CBQRX6MMPKQSMIPJA27UO7D2CFYBXKMTD2J7XF6O2SUKSJAJ6RBL2RPR`](https://stellar.expert/explorer/testnet/contract/CBQRX6MMPKQSMIPJA27UO7D2CFYBXKMTD2J7XF6O2SUKSJAJ6RBL2RPR)); the frontend and backend run locally today.
+The recorded testnet values are in each repo's `.env.example`;
+empty values still produce honest "not configured" states instead
+of guessing.
 
 ## Toolchain (verified versions)
 
@@ -67,7 +68,7 @@ values are honest states, not errors:
 | Variable | Meaning |
 | --- | --- |
 | `NEXT_PUBLIC_STELLAR_NETWORK` | `testnet` (default) or `mainnet` |
-| `NEXT_PUBLIC_CONTRACT_ID` | Deployed contract ID. Empty until deployment; contract actions stay disabled and the UI says so |
+| `NEXT_PUBLIC_CONTRACT_ID` | Deployed contract ID; testnet value `CBQRX6MMPKQSMIPJA27UO7D2CFYBXKMTD2J7XF6O2SUKSJAJ6RBL2RPR`. Empty disables contract actions and the UI says so |
 | `NEXT_PUBLIC_MIN_STAKE_USDC` / `NEXT_PUBLIC_MAX_STAKE_USDC` | Stake bounds matching the deployed contract (1 and 10) |
 | `NEXT_PUBLIC_STELLAR_RPC_URL` | Soroban RPC endpoint. Testnet defaults to the SDF public endpoint; mainnet must set a provider URL |
 | `NEXT_PUBLIC_BACKEND_API_URL` | Backend API base URL. Empty shows honest empty states for indexed data and bot games |
@@ -82,7 +83,7 @@ backend).
 ```sh
 cd checkersmate-backend
 pnpm install
-cp .env.example .env       # fill in DATABASE_URL; CONTRACT_ID once deployed
+cp .env.example .env       # fill in DATABASE_URL; CONTRACT_ID is the testnet ID above
 pnpm build
 pnpm start
 ```
@@ -95,7 +96,7 @@ Configuration is environment-only. Never commit a real `.env`.
 | `STELLAR_NETWORK` | `testnet` (default) or `mainnet` |
 | `STELLAR_RPC_URL` | Soroban RPC endpoint; empty on testnet uses the SDF public endpoint |
 | `STELLAR_MAINNET_RPC_URL` | Required on mainnet; there is no SDF-run public mainnet RPC |
-| `CONTRACT_ID` | Deployed `CheckersGame` ID. Empty until deployment: the indexer stays off and `/health` says so |
+| `CONTRACT_ID` | Deployed `CheckersGame` ID; testnet value `CBQRX6MMPKQSMIPJA27UO7D2CFYBXKMTD2J7XF6O2SUKSJAJ6RBL2RPR`. Empty keeps the indexer off and `/health` says so |
 | `INDEXER_START_LEDGER` | Ledger the contract was deployed at; indexing starts here |
 | `PORT` / `HOST` | HTTP bind; defaults 3000 and 0.0.0.0 |
 | `CORS_ORIGINS` | Comma-separated browser origins allowed by CORS; empty allows none |

@@ -88,8 +88,9 @@ contract read, the contract wins — see
 
 ## Deployment status
 
-The contract, frontend, and backend are built and tested but **not yet
-deployed**; the testnet deployment is pending. Until it lands there is
-no contract ID and no live app URL, and these docs will not invent
-one. Everything can be run locally today — see
+The contract is **deployed on Stellar testnet** (2026-12-17):
+[`CBQRX6MMPKQSMIPJA27UO7D2CFYBXKMTD2J7XF6O2SUKSJAJ6RBL2RPR`](https://stellar.expert/explorer/testnet/contract/CBQRX6MMPKQSMIPJA27UO7D2CFYBXKMTD2J7XF6O2SUKSJAJ6RBL2RPR), stakes 1–10 USDC, K-factor 32. The frontend and
+backend are built and tested but not hosted yet, so there is no live
+app URL, and these docs will not invent one. Everything can be run
+locally today — see
 [Local setup](/developers/local-setup/).

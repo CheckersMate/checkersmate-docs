@@ -31,9 +31,9 @@ An Astro Starlight site (`src/content/docs/`):
 - Developers: local setup with verified toolchain versions,
   architecture, and the backend API / frontend SDK reference.
 
-The contract, frontend, and backend are built and tested but not yet
-deployed; the testnet deployment is pending, so the docs publish no
-contract ID or live URL yet.
+The contract is deployed on Stellar testnet (2026-12-17):
+[`CBQRX6MMPKQSMIPJA27UO7D2CFYBXKMTD2J7XF6O2SUKSJAJ6RBL2RPR`](https://stellar.expert/explorer/testnet/contract/CBQRX6MMPKQSMIPJA27UO7D2CFYBXKMTD2J7XF6O2SUKSJAJ6RBL2RPR). The frontend and backend are built and tested
+but not hosted yet, so there is no live app URL.
 
 ## Run locally
 

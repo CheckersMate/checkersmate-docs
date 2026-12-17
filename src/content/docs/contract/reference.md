@@ -9,11 +9,12 @@ ratings. It calls the USDC Stellar Asset Contract to pull stakes in
 and pay winnings out. There are exactly twelve public functions.
 
 :::note[Deployment status]
-The contract is built and tested but not yet deployed; the testnet
-deployment is pending, so there is no contract ID to publish yet.
-Once deployed, the ID will be recorded here and in the contract
-repo's README. Configuration in the app and backend comes from
-environment variables — see [Local setup](/developers/local-setup/).
+Deployed on Stellar testnet on 2026-12-17. Contract ID:
+[`CBQRX6MMPKQSMIPJA27UO7D2CFYBXKMTD2J7XF6O2SUKSJAJ6RBL2RPR`](https://stellar.expert/explorer/testnet/contract/CBQRX6MMPKQSMIPJA27UO7D2CFYBXKMTD2J7XF6O2SUKSJAJ6RBL2RPR). Admin: `GCAI7AQFPU5BGS7RCYYE7OS7SEI3PGS4HUNVN2J2X2LXXAVZRWHEYLR6`. Testnet USDC:
+`CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA`;
+stakes 1–10 USDC; K-factor 32. Configuration in the app and backend
+comes from environment variables — see
+[Local setup](/developers/local-setup/).
 :::
 
 Every write function takes the acting address as its first argument
@@ -53,7 +54,7 @@ point the contract at a fake token. Stores the config (with the
 default rating hard-coded at 1000) and sets the next match ID to 1.
 Fails with `AlreadyInitialized` on a second call and
 `StakeOutOfRange` if `min_stake` is not positive or `max_stake` is
-below it. The planned deployment values are 1 USDC minimum, 10 USDC
+below it. The testnet deployment values are 1 USDC minimum, 10 USDC
 maximum, K-factor 32.
 
 ## create_match
